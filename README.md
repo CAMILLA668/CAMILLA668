@@ -7,6 +7,7 @@
 - 📚 Estudando arquitetura MVC, orientação a objetos, testes automatizados e boas práticas de programação.
 - 💡 Tenho interesse em desenvolvimento Front-end e desenvolvimento de sistemas.
 - 😄 Pronomes: ela/dela.
+- 🌐 Portfólio: https://camilla668.github.io/camilavitoria.github.io/
 <div>
    <a href = "mailto:camilavitoria.prof@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/camila-vitoria-moreira-8a0a88304/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
