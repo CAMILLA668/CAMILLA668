@@ -1,4 +1,4 @@
-# Olá! Eu sou a Camila Vitoria
+# Olá! Eu sou a Camila Vitoria ✨
 
 💻 Estudante de Desenvolvimento de Sistemas no SENAI e desenvolvedora web em formação.
 
